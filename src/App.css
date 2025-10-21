@@ -1,0 +1,138 @@
+/* 🕰️ Retro Classic Theme - Red | Bone White | Black */
+
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Rubik+Mono+One&display=swap');
+
+.App {
+  font-family: 'Press Start 2P', cursive;
+  text-align: center;
+  padding: 40px;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #2b0000, #000000 50%, #4b0000);
+  color: #fdf5e6; /* bone white */
+  border-top: 8px solid #ff0000;
+  border-bottom: 8px solid #ff0000;
+  position: relative;
+  overflow: hidden;
+}
+
+/* 🌀 Subtle flicker effect like old CRT screens */
+.App::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: repeating-linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0.03) 0px,
+    rgba(255, 255, 255, 0.03) 1px,
+    transparent 1px,
+    transparent 3px
+  );
+  pointer-events: none;
+  animation: flicker 1s infinite linear alternate;
+}
+
+@keyframes flicker {
+  0% { opacity: 0.8; }
+  100% { opacity: 1; }
+}
+
+/* 🔴 Retro Header */
+h1 {
+  font-family: 'Rubik Mono One', sans-serif;
+  font-size: 2.2rem;
+  margin-bottom: 30px;
+  color: #ff1a1a;
+  text-shadow: 3px 3px 0px #000000, 6px 6px 15px rgba(255, 0, 0, 0.8);
+  animation: pulse 2s infinite alternate;
+}
+
+@keyframes pulse {
+  0% { text-shadow: 3px 3px 0px #000000, 6px 6px 15px rgba(255, 0, 0, 0.8); }
+  100% { text-shadow: 3px 3px 0px #000000, 4px 4px 10px rgba(255, 50, 50, 0.6); }
+}
+
+/* 💾 Vintage-style buttons */
+button {
+  font-family: 'Press Start 2P', cursive;
+  background: #ff0000;
+  color: #fdf5e6;
+  border: 2px solid #fdf5e6;
+  padding: 10px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  box-shadow: 0 4px 0 #000;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+button:hover {
+  background: #fdf5e6;
+  color: #ff0000;
+  border-color: #ff0000;
+  box-shadow: 0 6px 0 #000;
+  transform: translateY(-2px);
+}
+
+/* 🧱 Card styling retro mix (used in CertificateList & Form) */
+.certificate-card, 
+.form-container {
+  background: #0d0d0d;
+  border: 2px solid #ff0000;
+  border-radius: 10px;
+  color: #fdf5e6;
+  box-shadow: 0 0 20px rgba(255, 0, 0, 0.4);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.certificate-card:hover, 
+.form-container:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 25px rgba(255, 0, 0, 0.8);
+}
+
+/* ✍️ Inputs styled like old forms */
+form input,
+form textarea {
+  background: #111;
+  color: #fdf5e6;
+  border: 2px solid #ff0000;
+  padding: 10px;
+  border-radius: 5px;
+  font-family: 'Press Start 2P', cursive;
+  width: 100%;
+  margin-bottom: 10px;
+  font-size: 10px;
+}
+
+form input:focus,
+form textarea:focus {
+  outline: none;
+  background: #1a0000;
+  border-color: #fdf5e6;
+}
+
+/* 🎞️ Retro animation for elements */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.App > * {
+  animation: fadeIn 0.8s ease forwards;
+}
+
+/* 🌈 Scrollbar for style consistency */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: #ff0000;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-track {
+  background: #1a1a1a;
+}

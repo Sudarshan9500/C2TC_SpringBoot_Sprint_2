@@ -1,0 +1,76 @@
+/* 🧾 CertificateForm.css - Playful & Colorful 💫 */
+
+.form-container {
+  background: linear-gradient(145deg, #ffffff, #f1f5f9);
+  border-radius: 15px;
+  box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.1);
+  width: 90%;
+  max-width: 600px;
+  margin: 0 auto 40px;
+  padding: 25px;
+  text-align: left;
+  border-left: 8px solid #ff5e62;
+  animation: fadeIn 1s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.form-container h2 {
+  text-align: center;
+  color: #2c3e50;
+  font-size: 1.6rem;
+  margin-bottom: 20px;
+}
+
+form input,
+form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  border: 2px solid #e0e0e0;
+  font-size: 0.95rem;
+  transition: all 0.2s ease;
+}
+
+form input:focus,
+form textarea:focus {
+  border-color: #ff9966;
+  box-shadow: 0 0 6px rgba(255, 153, 102, 0.5);
+  outline: none;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 90px;
+}
+
+form button {
+  background: linear-gradient(90deg, #00c6ff, #0072ff);
+  border: none;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: block;
+  margin: 0 auto;
+}
+
+form button:hover {
+  background: linear-gradient(90deg, #6a11cb, #2575fc);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(37, 117, 252, 0.4);
+}
+
+/* 🧡 Emoji Decorations */
+.form-container h2::before {
+  content: "🎓 ";
+}
+.form-container h2::after {
+  content: " 📜";
+}
